@@ -1,0 +1,5 @@
+{
+    "best_threshold": 0.2894139163117584,
+    "algorithm": "Random Forest",
+    "framework": "Spark MLlib"
+}

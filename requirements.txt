@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pyspark==4.0.5
+scikit-learn
+matplotlib

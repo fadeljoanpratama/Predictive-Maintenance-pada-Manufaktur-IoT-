@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1796051428772,"sparkVersion":"4.0.5","uid":"OneHotEncoder_d593fdc0ed30","paramMap":{"handleInvalid":"keep","outputCols":["Type_Vector"],"inputCols":["Type_Index"]},"defaultParamMap":{"handleInvalid":"error","outputCol":"OneHotEncoder_d593fdc0ed30__output","dropLast":true}}
